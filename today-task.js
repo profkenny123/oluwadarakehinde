@@ -1,24 +1,26 @@
 window.TODAY_TASK = {
-  date: '2026-12-06',
-  title: 'Share Peter Obi’s Kwara pledge: pursue kidnappers into the bush — 41 days to election',
-  desc: 'With 41 days to the 16 January 2027 election, today’s task is to share Peter Obi’s message from the Ilorin/Kwara town hall: he will pursue kidnappers into the bush, unite Nigeria across faiths, prioritise production, education and end corruption. Pair it with Oluwadara Kehinde (Akan)’s local agenda for security of livelihoods, youth empowerment and rural welfare in Yewa North / Imeko-Afon. Engage friends and family. Get your PVC. A New Nigeria is Possible.',
+  date: '2026-12-07',
+  title: 'Share Oluwadara Kehinde\'s Youth Empowerment Agenda \u2014 40 days to election',
+  desc: 'With 40 days to the 16 January 2027 election, today\'s task is to share Oluwadara Kehinde (Akan)\'s people-centred agenda on Youth Empowerment for Yewa North / Imeko-Afon: skills acquisition, employment, entrepreneurship support, digital and IT training, and giving young people a voice in governance. Pair it with Peter Obi\'s national vision of competence, production over consumption, and free education. Engage friends and family. Get your PVC. A New Nigeria is Possible.',
   image: '/gallery/candidate-profile2.jpg',
   share: function () {
     var link = (typeof shareLink === 'function') ? shareLink() : (window.location.origin + '/');
     return [
-      '41 DAYS TO ELECTION — PURSUE KIDNAPPERS INTO THE BUSH',
+      '40 DAYS TO ELECTION \u2014 YOUTH EMPOWERMENT',
       '',
-      'Peter Obi in Ilorin, Kwara: If anyone kidnaps anybody and rushes into the bush, we will go inside the bush with the person.',
-      'We will unite Nigeria — Christian and Muslim leadership, competence, character and compassion. Move from consumption to production. Free education. End corruption.',
+      'Oluwadara Kehinde (Akan), NDC candidate for Yewa North / Imeko-Afon, is committed to youth empowerment:',
+      '• Skills acquisition and vocational training',
+      '• Employment and entrepreneurship support',
+      '• Digital and IT training',
+      '• Young people having a real voice in governance \u2014 not just mobilised at election time',
       '',
-      'Locally, support Oluwadara Kehinde (Akan), NDC candidate for Yewa North / Imeko-Afon.',
-      'His agenda: Education & Skills, Youth Empowerment, Agriculture, Entrepreneurship, Accountable Representation, Infrastructure & Rural Welfare.',
+      'This local agenda pairs with Peter Obi\'s national vision: competence, character, compassion, free education, and moving Nigeria from consumption to production.',
       '',
       'Get your PVC. Talk to friends and family. Vote Oluwadara Kehinde (Akan).',
       'OK is Okay. NDC is Okay. Nigeria will be Okay.',
       '',
       'Join and share: ' + link,
-      '#OKisOkay #NDC2027 #YewaNorth #ImekoAfon #PeterObi #NewNigeria #41Days #Security'
+      '#OKisOkay #NDC2027 #YewaNorth #ImekoAfon #PeterObi #NewNigeria #40Days #YouthEmpowerment'
     ].join('\n');
   }
 };
