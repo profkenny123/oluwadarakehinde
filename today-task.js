@@ -1,26 +1,26 @@
 window.TODAY_TASK = {
-  date: '2026-12-07',
-  title: 'Share Oluwadara Kehinde\'s Youth Empowerment Agenda \u2014 40 days to election',
-  desc: 'With 40 days to the 16 January 2027 election, today\'s task is to share Oluwadara Kehinde (Akan)\'s people-centred agenda on Youth Empowerment for Yewa North / Imeko-Afon: skills acquisition, employment, entrepreneurship support, digital and IT training, and giving young people a voice in governance. Pair it with Peter Obi\'s national vision of competence, production over consumption, and free education. Engage friends and family. Get your PVC. A New Nigeria is Possible.',
+  date: '2026-12-08',
+  title: 'Share Peter Obi\'s Adamawa Unity Message and Oluwadara Kehinde\'s Local Agenda \u2014 39 days to election',
+  desc: 'With 39 days to the 16 January 2027 election, today\'s task is to share Peter Obi\'s powerful message from the Yola/Adamawa town hall: uniting Nigerians across ethnic, religious and political lines, urging everyone to get their PVC, and promising free education, electricity and healthcare. Pair it with Oluwadara Kehinde (Akan)\'s people-centred agenda for Yewa North / Imeko-Afon focused on accountable representation, infrastructure, youth empowerment and rural welfare. Engage friends and family. A New Nigeria is Possible.',
   image: '/gallery/candidate-profile2.jpg',
   share: function () {
     var link = (typeof shareLink === 'function') ? shareLink() : (window.location.origin + '/');
     return [
-      '40 DAYS TO ELECTION \u2014 YOUTH EMPOWERMENT',
+      '39 DAYS TO ELECTION \u2014 UNITY + LOCAL AGENDA',
       '',
-      'Oluwadara Kehinde (Akan), NDC candidate for Yewa North / Imeko-Afon, is committed to youth empowerment:',
-      '• Skills acquisition and vocational training',
-      '• Employment and entrepreneurship support',
-      '• Digital and IT training',
-      '• Young people having a real voice in governance \u2014 not just mobilised at election time',
+      'Peter Obi in Adamawa: We will unite Nigeria across tribes, faiths and politics. Get your PVC. Free education, reliable power and healthcare are possible.',
       '',
-      'This local agenda pairs with Peter Obi\'s national vision: competence, character, compassion, free education, and moving Nigeria from consumption to production.',
+      'Pair the national vision with Oluwadara Kehinde (Akan)\'s agenda for Yewa North / Imeko-Afon:',
+      '\u2022 Accountable, year-round representation',
+      '\u2022 Infrastructure and rural welfare',
+      '\u2022 Youth empowerment and skills',
+      '\u2022 Agriculture, entrepreneurship and education',
       '',
       'Get your PVC. Talk to friends and family. Vote Oluwadara Kehinde (Akan).',
       'OK is Okay. NDC is Okay. Nigeria will be Okay.',
       '',
       'Join and share: ' + link,
-      '#OKisOkay #NDC2027 #YewaNorth #ImekoAfon #PeterObi #NewNigeria #40Days #YouthEmpowerment'
+      '#OKisOkay #NDC2027 #YewaNorth #ImekoAfon #PeterObi #NewNigeria #39Days #Unity'
     ].join('\n');
   }
 };
