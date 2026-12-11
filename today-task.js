@@ -1,29 +1,29 @@
 window.TODAY_TASK = {
-  date: '2026-12-10',
-  title: 'Human Rights Day: Making Humanity Together \u2014 37 days to election',
-  desc: 'With 37 days to the 16 January 2027 election, today is International Human Rights Day (theme: Making Humanity Together). Human rights are our shared story, shared power and shared future. Oluwadara Kehinde (Akan) stands for accountable, people-centred representation that upholds the dignity and rights of every resident in Yewa North / Imeko-Afon. Engage friends and family. Get your PVC. A New Nigeria is Possible.',
-  image: '/gallery/human-rights-day-ok-2026-12-10.jpg',
+  date: '2026-12-11',
+  title: 'Peter Obi in Onitsha & Aba: 10,000MW, jobs & security — 36 days to election',
+  desc: 'With 36 days to the 16 January 2027 election, Peter Obi held powerful town halls and roadshows in Onitsha (Anambra) and Aba (Abia). He promised 10,000MW electricity, 40,000 classroom blocks, 10,000 healthcare centres, to pursue kidnappers into the bush, unite Nigeria, and move from consumption to production. Pair with Oluwadara Kehinde (Akan)\u2019s local agenda. Engage friends and family. Get your PVC. A New Nigeria is Possible.',
+  image: '/assets/candidate-profile.jpg',
   share: function () {
     var link = (typeof shareLink === 'function') ? shareLink() : (window.location.origin + '/');
     return [
-      '37 DAYS TO ELECTION \u2014 HUMAN RIGHTS DAY + LOCAL AGENDA',
+      '36 DAYS TO ELECTION — OBI IN ONITSHA & ABA + LOCAL AGENDA',
       '',
-      'Today is International Human Rights Day: Making Humanity Together.',
-      'Human rights are our shared story, power and future.',
+      'Peter Obi shut down Onitsha and engaged Aba: promises 10,000MW electricity, jobs, security and national unity.',
+      'From day one, a new team will be in charge. Public money for public good. Pursue kidnappers into the bush.',
       '',
-      'Oluwadara Kehinde (Akan) commits to people-centred representation that protects the dignity, rights and welfare of every person in Yewa North / Imeko-Afon.',
-      '',
-      'Pair the national vision with local action:',
-      '\u2022 Accountable Representation',
+      'Pair the national vision with Oluwadara Kehinde (Akan)\u2019s people-centred agenda for Yewa North / Imeko-Afon:',
       '\u2022 Youth Empowerment',
+      '\u2022 Agriculture & Value Addition',
       '\u2022 Education & Skills',
-      '\u2022 Rural Welfare',
+      '\u2022 Accountable Representation',
+      '\u2022 Infrastructure & Rural Welfare',
       '',
       'Get your PVC. Talk to friends and family. Vote Oluwadara Kehinde (Akan).',
       'OK is Okay. NDC is Okay. Nigeria will be Okay.',
       '',
+      'Watch: https://www.youtube.com/watch?v=URPagMzkTLc',
       'Join and share: ' + link,
-      '#OKisOkay #NDC2027 #YewaNorth #ImekoAfon #PeterObi #NewNigeria #37Days #HumanRightsDay'
+      '#OKisOkay #NDC2027 #YewaNorth #ImekoAfon #PeterObi #NewNigeria #36Days #Onitsha #Aba'
     ].join('\n');
   }
 };
