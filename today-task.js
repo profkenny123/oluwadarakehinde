@@ -1,17 +1,17 @@
 window.TODAY_TASK = {
-  date: '2026-12-14',
-  title: 'Much Ado About NDC Manifesto: Share the vision of a productive Nigeria — 33 days to election',
-  desc: 'With 33 days to the 16 January 2027 election, today’s task is to share the discussion around the NDC manifesto “A New and Productive Nigeria Is Possible, and Nigeria Will Be OK”. The plan pledges a single four-year term, over 10% GDP growth through production, jobs, security, education and accountability. Pair it with Oluwadara Kehinde (Akan)’s people-centred agenda for Yewa North / Imeko-Afon. Engage friends and family. Get your PVC. A New Nigeria is Possible.',
+  date: '2026-12-15',
+  title: 'NDC Agents Ready: Protect every vote — 32 days to election',
+  desc: 'With 32 days to the 16 January 2027 election, today’s task is to share the news that the Nigeria Democratic Congress (NDC) has completed 100% submission of its polling unit agents to INEC. Party leader Seriake Dickson confirmed the achievement and announced training for agents. Pair this organisational readiness with Oluwadara Kehinde (Akan)’s people-centred agenda for Yewa North / Imeko-Afon. Engage friends and family. Get your PVC. Every vote must count. A New Nigeria is Possible.',
   image: '/assets/candidate-profile.jpg',
   share: function () {
     var link = (typeof shareLink === 'function') ? shareLink() : (window.location.origin + '/');
     return [
-      '33 DAYS TO ELECTION — NDC MANIFESTO: A PRODUCTIVE NIGERIA IS POSSIBLE',
+      '32 DAYS TO ELECTION — NDC AGENTS READY: PROTECT EVERY VOTE',
       '',
-      'Peter Obi and Rabiu Kwankwaso’s plan: Single four-year term. Over 10% annual GDP growth. Shift from consumption to production. 10,000MW electricity. Jobs, security, education, healthcare. Judge us by results, not speeches.',
-      'Read the analysis: https://www.thisdaylive.com/2026/12/14/much-ado-about-ndcs-manifesto/',
+      'The Nigeria Democratic Congress has completed 100% submission of polling agents to INEC. A party less than a year old has organised nationwide. Training starts this December.',
+      'Read: https://pmnewsnigeria.com/2026/12/15/2027-ndc-completes-submission-of-party-agents-to-inec/',
       '',
-      'Pair the national vision with Oluwadara Kehinde (Akan)’s people-centred agenda for Yewa North / Imeko-Afon:',
+      'Pair the national readiness with Oluwadara Kehinde (Akan)’s people-centred agenda for Yewa North / Imeko-Afon:',
       '• Youth Empowerment',
       '• Agriculture & Value Addition',
       '• Education & Skills',
@@ -23,7 +23,7 @@ window.TODAY_TASK = {
       'OK is Okay. NDC is Okay. Nigeria will be Okay.',
       '',
       'Join and share: ' + link,
-      '#OKisOkay #NDC2027 #YewaNorth #ImekoAfon #PeterObi #NewNigeria #33Days #Manifesto #ProductiveNigeria'
+      '#OKisOkay #NDC2027 #YewaNorth #ImekoAfon #PeterObi #NewNigeria #32Days #ProtectEveryVote #AgentsReady'
     ].join('\n');
   }
 };
