@@ -1,15 +1,15 @@
 window.TODAY_TASK = {
-  date: '2026-12-17',
-  title: 'Obi in Ughelli: Heal Nigeria — Jobs, Security & Free Education — 30 days to election',
-  desc: 'With 30 days to the 16 January 2027 election, today\u2019s task is to share Peter Obi\u2019s message from the Ughelli, Delta State flag-off rally: we will heal Nigeria by creating jobs, securing the nation, providing free and compulsory basic education, moving from consumption to production, and fighting corruption. Pair this national vision with Oluwadara Kehinde (Akan)\u2019s people-centred agenda for Yewa North / Imeko-Afon. Engage friends and family. Get your PVC. A New Nigeria is Possible.',
+  date: '2026-12-18',
+  title: 'Supreme Court Affirms NDC Registration — 29 days to election',
+  desc: 'With 29 days to the 16 January 2027 election, today\u2019s task is to share the Supreme Court decision affirming the registration of the Nigeria Democratic Congress (NDC). The platform for Peter Obi and Rabiu Kwankwaso is now secure. Pair this national milestone with Oluwadara Kehinde (Akan)\u2019s people-centred agenda for Yewa North / Imeko-Afon. Engage friends and family. Get your PVC. A New Nigeria is Possible.',
   image: '/assets/candidate-profile.jpg',
   share: function () {
     var link = (typeof shareLink === 'function') ? shareLink() : (window.location.origin + '/');
     return [
-      '30 DAYS TO ELECTION — OBI IN UGHELLI: HEAL NIGERIA',
+      '29 DAYS TO ELECTION — SUPREME COURT AFFIRMS NDC',
       '',
-      'Peter Obi at the Ughelli rally: Every Nigerian is hungry. We will heal Nigeria. Move from consumption to production so our people can have jobs. Free and compulsory basic education. Fight corruption and insecurity. Voting Kwankwaso and me means voting to repair this country.',
-      'Read: https://thenationonlineng.net/obi-i-will-heal-nigeria/',
+      'The Supreme Court has affirmed the registration of the Nigeria Democratic Congress (NDC). In a 3-2 decision, the apex court dismissed the appeal challenging NDC\u2019s recognition by INEC. The platform for Peter Obi and Rabiu Kwankwaso is secure.',
+      'Read: https://tribuneonlineng.com/just-in-supreme-court-dismisses-appeal-against-ndcs-registration/',
       '',
       'Pair the national vision with Oluwadara Kehinde (Akan)\u2019s people-centred agenda for Yewa North / Imeko-Afon:',
       '\u2022 Youth Empowerment',
@@ -23,7 +23,7 @@ window.TODAY_TASK = {
       'OK is Okay. NDC is Okay. Nigeria will be Okay.',
       '',
       'Join and share: ' + link,
-      '#OKisOkay #NDC2027 #YewaNorth #ImekoAfon #PeterObi #NewNigeria #30Days #Ughelli #HealNigeria'
+      '#OKisOkay #NDC2027 #YewaNorth #ImekoAfon #PeterObi #NewNigeria #29Days #SupremeCourt #NDC'
     ].join('\n');
   }
 };
