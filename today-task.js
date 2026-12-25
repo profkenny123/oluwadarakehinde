@@ -1,18 +1,18 @@
 window.TODAY_TASK = {
-  date: '2026-12-24',
-  title: 'Merry Christmas from Oluwadara Kehinde (Akan) — share the festive message and 23 Days to a New Nigeria',
-  desc: 'With 23 days to the 16 January 2027 election, today’s task is a Christmas greeting. Oluwadara Kehinde (Akan) wishes all supporters, teachers, farmers, traders, youth and families in Yewa North / Imeko-Afon and across Nigeria a joyful Christmas. Pair the season of hope with his people-centred agenda and the national NDC vision of competence, production, security and unity led by Peter Obi and Rabiu Kwankwaso. Engage friends and family. Get your PVC. A New Nigeria is Possible.',
+  date: '2026-12-25',
+  title: 'Merry Christmas Day — 22 Days to a New Nigeria. Share hope, Oluwadara Kehinde (Akan) and the NDC vision',
+  desc: 'Today is Christmas Day, 25 December 2026, with 22 days until the 16 January 2027 election. Oluwadara Kehinde (Akan) joins Peter Obi’s message: Christmas is a sacred assurance that light overcomes darkness and God has not forsaken Nigeria. Share the festive greeting, the people-centred agenda for Yewa North / Imeko-Afon, and the national call for leaders of character, competence and compassion. Engage friends and family. Get your PVC. A New Nigeria is Possible.',
   image: '/assets/candidate-profile.jpg',
   share: function () {
     var link = (typeof shareLink === 'function') ? shareLink() : (window.location.origin + '/');
     return [
-      'MERRY CHRISTMAS — 23 DAYS TO A NEW NIGERIA',
+      'MERRY CHRISTMAS DAY — 22 DAYS TO A NEW NIGERIA',
       '',
       'Oluwadara Kehinde (Akan) wishes you and your family a joyful, peaceful Christmas.',
       '',
-      'Teachers, farmers, traders, artisans, students and every hardworking person in Yewa North / Imeko-Afon — you are the reason we keep going. From our mothers to our tutors, hope is alive.',
+      'As Peter Obi said today: “Christmas is far more than a time of celebration and festivity. It is a sacred assurance that light will ultimately overcome darkness, hope will prevail over despair, and love will conquer hatred. God has not forsaken Nigeria.”',
       '',
-      'Pair this season of goodwill with the people-centred agenda:',
+      'Pair this season of goodwill with the people-centred agenda for Yewa North / Imeko-Afon:',
       '• Youth Empowerment',
       '• Agriculture & Value Addition',
       '• Entrepreneurship & Small Business',
@@ -20,13 +20,13 @@ window.TODAY_TASK = {
       '• Accountable Representation',
       '• Infrastructure & Rural Welfare',
       '',
-      'Nationally, Peter Obi and Kwankwaso continue the message of unity, security and production. 23 days to 16 January 2027.',
+      'Reject violence, vote-buying and divisions. Elect leaders of character, competence and compassion. 22 days to 16 January 2027.',
       '',
       'Get your PVC. Talk to friends and family. Vote Oluwadara Kehinde (Akan).',
       'OK is Okay. NDC is Okay. Nigeria will be Okay.',
       '',
       'See more: ' + link,
-      '#OKisOkay #NDC2027 #YewaNorth #ImekoAfon #PeterObi #NewNigeria #23Days #MerryChristmas #OluwadaraKehinde'
+      '#OKisOkay #NDC2027 #YewaNorth #ImekoAfon #PeterObi #NewNigeria #22Days #MerryChristmas #OluwadaraKehinde'
     ].join('\n');
   }
 };
