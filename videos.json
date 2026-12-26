@@ -1,5 +1,12 @@
 [
   {
+    "id": "obi-kano-production-vision-26dec",
+    "title": "Peter Obi in Kano: From Consumption to Production — Revive Factories, Create Jobs, Lift Nigerians Out of Poverty",
+    "youtubeId": "wCX1yizqF_s",
+    "source": "YouTube / Related coverage",
+    "tag": "Kano Visit · Production Economy · Viral · Share"
+  },
+  {
     "id": "obi-christmas-hope-25dec",
     "title": "Peter Obi Christmas Message 2026: God Has Not Forsaken Nigeria — Hope, Peace & Competent Leadership",
     "youtubeId": "g3ww1JQbsvY",
@@ -14,13 +21,6 @@
     "tag": "Press Conference · Viral · Share"
   },
   {
-    "id": "obi-official-abia-visit",
-    "title": "My visit to the people of Abia state. -PO | Official Peter Obi Channel",
-    "youtubeId": "Xxx_ySUG72U",
-    "source": "YouTube / @peterobi27",
-    "tag": "Abia Engagement · Official · Share"
-  },
-  {
     "id": "obi-lagos-markets-21dec",
     "title": "Peter Obi & Kwankwaso at Alaba International Market, Lagos — Massive Crowd, SME Support Pledge",
     "youtubeId": "gtlVXAcPx5Q",
@@ -28,17 +28,17 @@
     "tag": "Lagos Markets · Viral · Share"
   },
   {
-    "id": "obi-ughelli-highlights-16dec",
-    "title": "UGHELLI, WARRI & EFFURUN SHOW OBI-KWANKWASO FULL LOYALTY — Delta Highlights",
-    "youtubeId": "EuyicNkAOgI",
-    "source": "YouTube",
-    "tag": "Ughelli Delta · Viral · Share"
-  },
-  {
     "id": "obi-ogun-crowd-12dec",
     "title": "Peter Obi In Ogun State! The Crowd That Welcomed Him Is Insane — Abeokuta Town Hall & Markets",
     "youtubeId": "A0CBYjI2n2o",
     "source": "YouTube",
     "tag": "Ogun Town Hall · Viral · Share"
+  },
+  {
+    "id": "obi-official-abia-visit",
+    "title": "My visit to the people of Abia state. -PO | Official Peter Obi Channel",
+    "youtubeId": "Xxx_ySUG72U",
+    "source": "YouTube / @peterobi27",
+    "tag": "Abia Engagement · Official · Share"
   }
 ]
