@@ -1,18 +1,18 @@
 window.TODAY_TASK = {
-  date: '2026-12-25',
-  title: 'Merry Christmas Day — 22 Days to a New Nigeria. Share hope, Oluwadara Kehinde (Akan) and the NDC vision',
-  desc: 'Today is Christmas Day, 25 December 2026, with 22 days until the 16 January 2027 election. Oluwadara Kehinde (Akan) joins Peter Obi’s message: Christmas is a sacred assurance that light overcomes darkness and God has not forsaken Nigeria. Share the festive greeting, the people-centred agenda for Yewa North / Imeko-Afon, and the national call for leaders of character, competence and compassion. Engage friends and family. Get your PVC. A New Nigeria is Possible.',
+  date: '2026-12-26',
+  title: '21 Days to Election: Share Peter Obi’s Kano Pledge — From Consumption to Production. Oluwadara Kehinde (Akan) for Yewa North/Imeko-Afon',
+  desc: 'Today, 26 December 2026, with 21 days until the 16 January 2027 election. Peter Obi, while in Kano with Kwankwaso, pledged to lift Nigerians out of poverty, revive dead factories in places like Bompai and Sharada, support small businesses and move Nigeria from consumption to production. Pair this national vision with Oluwadara Kehinde (Akan)’s people-centred agenda for Yewa North / Imeko-Afon: youth empowerment, agriculture & value addition, entrepreneurship, education & skills, accountable representation and rural welfare. Share with friends and family. Get your PVC. A New and Productive Nigeria is Possible.',
   image: '/assets/candidate-profile.jpg',
   share: function () {
-    var link = (typeof shareLink === 'function') ? shareLink() : (window.location.origin + '/');
+    var link = (typeof shareLink === 'function') ? shareLink() : (window.location.origin + '/news');
     return [
-      'MERRY CHRISTMAS DAY — 22 DAYS TO A NEW NIGERIA',
+      '21 DAYS TO ELECTION — FROM CONSUMPTION TO PRODUCTION',
       '',
-      'Oluwadara Kehinde (Akan) wishes you and your family a joyful, peaceful Christmas.',
+      'Peter Obi in Kano: We will lift Nigerians out of poverty, revive industries, support small businesses and create jobs for our youth.',
       '',
-      'As Peter Obi said today: “Christmas is far more than a time of celebration and festivity. It is a sacred assurance that light will ultimately overcome darkness, hope will prevail over despair, and love will conquer hatred. God has not forsaken Nigeria.”',
+      '“We want to move Nigeria from consumption to production. We will support small businesses. We must bring those factories back.”',
       '',
-      'Pair this season of goodwill with the people-centred agenda for Yewa North / Imeko-Afon:',
+      'Locally, vote Oluwadara Kehinde (Akan) for Yewa North / Imeko-Afon:',
       '• Youth Empowerment',
       '• Agriculture & Value Addition',
       '• Entrepreneurship & Small Business',
@@ -20,13 +20,11 @@ window.TODAY_TASK = {
       '• Accountable Representation',
       '• Infrastructure & Rural Welfare',
       '',
-      'Reject violence, vote-buying and divisions. Elect leaders of character, competence and compassion. 22 days to 16 January 2027.',
-      '',
-      'Get your PVC. Talk to friends and family. Vote Oluwadara Kehinde (Akan).',
+      '21 days to 16 January 2027. Get your PVC. Engage friends and family. Every vote must count.',
       'OK is Okay. NDC is Okay. Nigeria will be Okay.',
       '',
-      'See more: ' + link,
-      '#OKisOkay #NDC2027 #YewaNorth #ImekoAfon #PeterObi #NewNigeria #22Days #MerryChristmas #OluwadaraKehinde'
+      'Read more & share: ' + link,
+      '#OKisOkay #NDC2027 #YewaNorth #ImekoAfon #PeterObi #NewNigeria #21Days #FromConsumptionToProduction #OluwadaraKehinde'
     ].join('\n');
   }
 };
